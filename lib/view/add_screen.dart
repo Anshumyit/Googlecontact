@@ -4,7 +4,7 @@ import '../controller/contact_provider.dart';
 import '../models/contact_model.dart';
 import 'package:flutter/services.dart';
 
-import '../utlis/color.dart';
+import '../utlis/custom.dart';
 
 class AddScreen extends StatefulWidget {
   const AddScreen({super.key});

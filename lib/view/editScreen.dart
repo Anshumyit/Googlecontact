@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../controller/contact_provider.dart';
 import '../models/contact_model.dart';
-import '../utlis/color.dart';
+import '../utlis/custom.dart';
 import '../utlis/dialogbox.dart';
 import 'package:flutter/services.dart';
 
